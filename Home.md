@@ -23,7 +23,6 @@ Con ritmos cautivadores y letras profundas,
         <source src="Natanael Cano X Oscar Maydon - Madonna  [Official Video].mp3" type="audio/mp3">
         Tu navegador no soporta el elemento de audio.
     </audio>
-![natanael cano](https://www.billboard.com/wp-content/uploads/2023/06/Natanael-Cano-cr-Fernando-Uzcanga-@feruzcanga-billboard-1548.jpg?w=942&h=623&crop=1&resize=942%2C623)
 
              "The Neighbourhood", banda estadounidense formada en 2011 en California. Su estilo musical abarca el rock alternativo, el indie pop y el R&B, y se caracterizan por sus letras melancólicas y su estética distintiva.
 "The Neighbourhood" ha ganado popularidad con canciones como "Sweater Weather", "Daddy Issues", "R.I.P. 2 My Youth", entre otras. 
